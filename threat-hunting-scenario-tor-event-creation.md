@@ -94,4 +94,4 @@ DeviceFileEvents
 ## Revision History:
 | **Version** | **Changes**                   | **Date**         | **Modified By**   |
 |-------------|-------------------------------|------------------|-------------------|
-| 1.0         | Initial draft                  | `December 6, 2026`  | `Samir Wafa`   
+| 1.0         | Initial draft                  | `December 13, 2026`  | `Samir Wafa`   
